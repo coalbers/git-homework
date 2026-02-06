@@ -1,0 +1,3 @@
+I learned how to create a repository in Github using terminal(Warp).
+From the git fundamentals page, I disquiesed how to stage and commit a file.
+From the lesson this week, I was taught how to revert a file to a former commit using the restore command.
