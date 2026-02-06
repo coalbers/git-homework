@@ -1,0 +1,3 @@
+From the different resources this week, I found the Git Fundamentals page to be extremely helpful. I found myself using it to practice to just get better at using the terminal(Warp).
+In the next section on Git and Github workflow, I was incredibly impressd with how we're able to edit different files. Before staging and commiting a change you're able to view the changes you're making using the git command.
+The last resource I found incrediblely useful was the restore command. This command allows. you to revert your file to the last commited file. This allows for mistakes to be made, without worrying about further issues.
